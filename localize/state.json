@@ -1,8 +1,7 @@
 {
-  "checkedAt": null,
-  "upstreamSha": null,
-  "version": null,
-  "tag": null,
-  "released": false,
-  "heartbeatAt": null
+  "checkedAt": "2026-12-01T10:13:25.590Z",
+  "upstreamSha": "59a2af5da84148218bfba5d99498638bde91f99a",
+  "version": "1.13.0",
+  "tag": "zh-v1.13.0-59a2af5",
+  "released": true
 }
